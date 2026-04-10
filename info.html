@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Information Page</title>
+    <link rel="stylesheet" href="homepage.css">
+</head>
+
+<body class="info">
+
+    <!-- Header -->
+    <header>
+        <img src="logo.png" class="logo">
+        <h1>Information Page</h1>
+
+        <!-- Logout Button -->
+        <button class="logout-btn" onclick="logout()">Logout</button>
+    </header>
+
+    <!-- Title -->
+    <h2>Select Information</h2>
+
+    <!-- Dropdown -->
+    <select onchange="showData(this.value)">
+        <option value="">Choose</option>
+        <option value="student">Student Information</option>
+        <option value="teacher">Teacher Information</option>
+    </select>
+
+    <!-- Table -->
+    <table id="dataTable">
+        <tr>
+            <th>Name</th>
+            <th>ID</th>
+            <th>Info</th>
+        </tr>
+    </table>
+
+    <!-- Contact -->
+    <div class="social">
+        <h3>Contact Us</h3>
+        <a href="https://www.linkedin.com" target="_blank">LinkedIn</a>
+    </div>
+
+    <!-- Script -->
+    <script>
+        function showData(value) {
+            var table = document.getElementById("dataTable");
+
+            table.innerHTML = "<tr><th>Name</th><th>ID</th><th>Info</th></tr>";
+
+            if (value === "student") {
+                table.innerHTML += "<tr><td>Rimas</td><td>1001</td><td>Student</td></tr>";
+            } 
+            else if (value === "teacher") {
+                table.innerHTML += "<tr><td>Ms. Maitha</td><td>2001</td><td>Teacher</td></tr>";
+            }
+        }
+
+        function logout() {
+            window.location.href = "index.html";
+        }
+    </script>
+
+</body>
+</html>

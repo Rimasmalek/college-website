@@ -1,0 +1,109 @@
+/* الصفحة */
+body {
+    font-family: Arial;
+    margin: 0;
+    background-color: #fff0f5;
+    text-align: center;
+}
+
+/* الهيدر */
+.home header {
+    display: flex;
+    justify-content: center;
+    position: relative;
+}
+
+.info header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 20px;
+}
+
+/* اللوقو */
+.logo {
+    width: 90px;
+}
+
+.home .logo {
+    position: absolute;
+    left: 20px;
+}
+
+.info .logo {
+    position: static;
+}
+
+/* العنوان */
+header h1 {
+    text-align: center;
+}
+
+/* زر اللوق اوت */
+.logout-btn {
+    background-color: #ff1493;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 8px;
+}
+
+button:hover {
+    background-color: #d63384;
+}
+
+/* بوكس اللوقن */
+.login-box {
+    background-color: white;
+    width: 320px;
+    margin: 40px auto;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.2);
+}
+
+/* الانبوت */
+input {
+    width: 90%;
+    padding: 10px;
+    margin: 8px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+/* الفيديو */
+video {
+    border-radius: 12px;
+}
+
+.social {
+    margin-top: 350px;
+}
+
+.socialHome{
+	margin-top: 20px;
+	
+}
+
+/* الدروب داون */
+select {
+    padding: 10px;
+    margin-top: 10px;
+}
+
+/* الجدول */
+table {
+    margin: 20px auto;
+    border-collapse: collapse;
+    width: 60%;
+    background-color: white;
+}
+
+th {
+    background-color: #ff69b4;
+    color: white;
+}
+
+th, td {
+    padding: 12px;
+    border: 1px solid #ccc;
+}
